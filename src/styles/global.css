@@ -1,0 +1,137 @@
+/*
+ * shifthuman.org
+ *
+ * Visual register: shared family with nickdawson.net (Source Serif 4, warm paper,
+ * generous whitespace, one-color flair) — but the flair is the ShiftHuman brick red,
+ * and the wordmark is set in Playfair Display Italic to match the existing brand.
+ */
+
+:root {
+  --ink: #1a1a1a;
+  --paper: #faf8f4;
+  --flair: #a10307;
+  --muted: #6b6660;
+  --hair: rgba(26, 26, 26, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-size: 18px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-optical-sizing: auto;
+  color: var(--ink);
+  background: var(--paper);
+  margin: 0;
+  padding: 0;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 4vw, 2.5rem) clamp(4rem, 8vw, 6rem);
+}
+
+/* Wordmark — Playfair Display Italic to match the existing logo */
+.wordmark {
+  font-family: 'Playfair Display', 'Source Serif 4', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.25rem, 10vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.5rem 0;
+}
+
+.rule {
+  width: 120px;
+  height: 6px;
+  background: var(--flair);
+  margin: 0 0 2.5rem 0;
+  border: 0;
+}
+
+/* Opener */
+.opener {
+  font-size: 1.4rem;
+  line-height: 1.45;
+  font-weight: 400;
+  margin: 0 0 5rem 0;
+  max-width: 32em;
+}
+
+.opener em {
+  font-style: italic;
+  color: var(--ink);
+}
+
+/* Pointer rows — eyebrow + line, same shape as nickdawson */
+.pointers {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 32em;
+}
+
+.pointer .eyebrow {
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 0.35rem 0;
+}
+
+.pointer p {
+  font-size: 1.15rem;
+  margin: 0;
+  max-width: 32em;
+}
+
+/* Links */
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--flair);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-thickness 0.15s ease;
+}
+a:hover {
+  color: var(--flair);
+  text-decoration-thickness: 2px;
+}
+
+.arrow {
+  color: var(--flair);
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 0.15em;
+}
+
+/* Footer */
+footer {
+  margin-top: 6rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--hair);
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+footer p { margin: 0; }
+
+@media (max-width: 600px) {
+  html { font-size: 17px; }
+  .opener { font-size: 1.2rem; margin-bottom: 4rem; }
+  .pointers { gap: 1.75rem; }
+  .pointer p { font-size: 1.1rem; }
+}
