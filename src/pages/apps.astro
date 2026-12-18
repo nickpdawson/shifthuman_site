@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+
+// Newest first. Store URLs omit the country code so Apple sends each visitor
+// to their own storefront.
+const apps = [
+  {
+    name: 'Turn Pro Ski Analysis',
+    href: 'https://apps.apple.com/app/turn-pro-ski-analysis/id6801680495',
+    note: 'Ski video review on iPhone. It tracks the skier\'s body and turns in a clip, and the analysis runs on the phone, so it works on the hill without a signal.',
+  },
+  {
+    name: 'Ready Trainer One',
+    href: 'https://apps.apple.com/app/ready-trainer-one/id6775938743',
+    note: 'Training insight for people on a GLP-1. Reads dose schedule, workouts, sleep and recovery from Apple Health.',
+  },
+  {
+    name: 'Snowcraft Skiing',
+    href: 'https://apps.apple.com/app/snowcraft-skiing/id6761331990',
+    note: 'For snowsports pros: all 58 PSIA-AASI alpine activities with demo video, NRM events, and filmed practice to share for feedback.',
+  },
+  {
+    name: 'Carvable',
+    href: 'https://apps.apple.com/app/carvable/id6759800295',
+    note: 'Find and compare runs by difficulty, pitch, vertical and aspect, then plan your next few laps.',
+  },
+  {
+    name: 'Juck Huck',
+    href: 'https://apps.apple.com/us/app/juck-huck/id6756224144',
+    note: 'Lift status, conditions and terrain picks for skiing and instructing at Jackson Hole. US App Store only.',
+  },
+];
+---
+<Base
+  title="apps · shift human"
+  description="iPhone apps from Shift Human, on the App Store."
+>
+  <p class="wordmark wordmark--small"><a href="/">shift human</a></p>
+  <hr class="rule" />
+
+  <h1 class="page-title">Apps</h1>
+  <p class="opener">Everything we have on the App Store. All free, all for iPhone.</p>
+
+  <ul class="app-list">
+    {apps.map((app) => (
+      <li>
+        <h2><a href={app.href}>{app.name}</a><span class="arrow">→</span></h2>
+        <p>{app.note}</p>
+      </li>
+    ))}
+  </ul>
+
+  <footer>
+    <p>Bozeman, Montana.</p>
+  </footer>
+</Base>

@@ -135,3 +135,45 @@ footer p { margin: 0; }
   .pointers { gap: 1.75rem; }
   .pointer p { font-size: 1.1rem; }
 }
+
+/* Apps page */
+.wordmark--small {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.wordmark a {
+  text-decoration: none;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin: 0 0 1rem 0;
+}
+
+.app-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 32em;
+}
+
+.app-list li {
+  border-bottom: 1px solid var(--hair);
+  padding: 1.5rem 0;
+}
+
+.app-list li:first-child { padding-top: 0; }
+.app-list li:last-child { border-bottom: 0; }
+
+.app-list h2 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin: 0 0 0.35rem 0;
+}
+
+.app-list p {
+  margin: 0;
+  color: var(--muted);
+}
